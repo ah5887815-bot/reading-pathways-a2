@@ -22,6 +22,33 @@
 .activity-card .resource-link{font-size:.84rem;font-weight:800}
 .activity-card.correct{border-color:#4b9b72;background:#f2faf4}.activity-card.incorrect{border-color:#d6a04a}
 .activity-count{font-size:.82rem;color:var(--muted);margin-top:.8rem}
+
+.activity-lab{margin:1.25rem 0;padding:1.2rem;border:1px solid var(--line);border-radius:18px;background:#f7fafb}
+.activity-lab h3{margin-bottom:.55rem}.activity-lab h4{color:var(--navy);margin:1rem 0 .4rem}
+.reading-text{background:#fff;border-left:4px solid var(--gold);padding:1rem 1.15rem;border-radius:0 12px 12px 0;line-height:1.8}
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.8rem;margin:1rem 0}
+.quiz-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:1rem}
+.quiz-card p{margin:.25rem 0 .7rem;font-weight:650}
+.quiz-card label{display:block;padding:.25rem 0;font-size:.92rem}
+.quiz-card button,.glossary-builder button,.project-planner button{border:0;border-radius:999px;background:var(--navy);color:white;padding:.55rem .9rem;font-weight:800;margin:.5rem .35rem .2rem 0}
+.quiz-feedback{font-weight:800;font-size:.85rem;min-height:1.3em}
+.evidence{background:#edf5ef;border-radius:10px;padding:.7rem .85rem;font-size:.9rem}
+.question-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.65rem;margin:.8rem 0}
+.question-cards>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem}
+.question-cards p{margin:.25rem 0 0}
+.mini-table{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:.8rem 0}
+.mini-row{display:grid;grid-template-columns:1fr 2fr 1.5fr;gap:.6rem;padding:.65rem;border-bottom:1px solid var(--line);font-size:.9rem}
+.mini-row:last-child{border-bottom:0}.mini-head{font-weight:850;background:#edf4f7;color:var(--navy)}
+.glossary-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.5rem}
+.glossary-fields input,.project-planner input,.project-planner textarea,.project-planner select{width:100%;padding:.65rem;border:1px solid #bdcbd2;border-radius:9px;background:white;font:inherit}
+.glossary-builder{background:#fff;padding:1rem;border-radius:12px}
+.glossary-builder table{width:100%;border-collapse:collapse;margin-top:.8rem}.glossary-builder td,.glossary-builder th{padding:.5rem;border:1px solid var(--line);text-align:left}
+.portfolio-checklist{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.55rem;background:#fff;padding:1rem;border-radius:12px}
+.portfolio-checklist label{display:flex;gap:.5rem;align-items:flex-start}
+.project-planner{display:grid;gap:.7rem;background:#fff;padding:1rem;border-radius:12px}
+.project-planner label{display:grid;gap:.25rem;font-weight:750;color:var(--navy)}
+.secondary{background:#607887!important}
+@media(max-width:560px){.mini-row{grid-template-columns:1fr;gap:.15rem}.activity-lab{padding:.85rem}}
 </style>
 </head>
 <body>
@@ -35,27 +62,128 @@
 
 <section class="section" id="metodologia"><div class="wrap"><div class="eyebrow">03 · Fundamentación</div><h2>Enfoque metodológico y pedagógico</h2><p class="intro">La secuencia articula cuatro componentes complementarios. Cada uno cumple una función dentro de la experiencia de aprendizaje.</p><div class="grid"><article class="card"><div class="kicker">Guided Reading</div><h3>Lectura guiada</h3><p>El docente establece propósitos, selecciona textos accesibles, modela estrategias, acompaña la práctica y retira gradualmente los apoyos para favorecer la autonomía.</p></article><article class="card"><div class="kicker">ABP · Project-Based Learning</div><h3>Aprendizaje basado en proyectos</h3><p>Los estudiantes utilizan la información comprendida para responder una pregunta orientadora y crear un producto dirigido a una audiencia escolar.</p></article><article class="card"><div class="kicker">Task-Based Learning</div><h3>Aprendizaje basado en tareas</h3><p>El inglés se utiliza con propósitos concretos: localizar información, comparar ideas, resolver una tarea, explicar hallazgos y elaborar mensajes.</p></article><article class="card"><div class="kicker">DUA</div><h3>Diseño Universal para el Aprendizaje</h3><p>Se ofrecen distintas formas de representación, participación y expresión: textos, imágenes, audios, instrucciones segmentadas y opciones de producto.</p></article></div><h3 style="margin-top:2rem">Ruta recurrente de lectura</h3><div class="grid"><article class="card"><div class="num">1</div><h3>Antes de leer</h3><p><b>Activar y anticipar.</b> Observar imágenes, leer el título, recuperar conocimientos previos, reconocer palabras clave y formular predicciones.</p></article><article class="card"><div class="num">2</div><h3>Durante la lectura</h3><p><b>Comprender y monitorear.</b> Leer por segmentos, subrayar información, identificar ideas, releer y utilizar pistas contextuales.</p></article><article class="card"><div class="num">3</div><h3>Después de leer</h3><p><b>Interpretar y transferir.</b> Responder preguntas literales e inferenciales, justificar con evidencia, resumir y aplicar la información.</p></article></div><h3 style="margin-top:2rem">Fases de implementación</h3><div class="timeline"><div class="week"><b>Fase 1 · Semana 1</b>Diagnóstico y reconocimiento de necesidades del grupo.</div><div class="week"><b>Fase 2 · Semanas 1–4</b>Modelado y práctica guiada de comprensión y vocabulario.</div><div class="week"><b>Fase 3 · Semanas 5–6</b>Transferencia al proyecto: selección de tema, lectura y planeación.</div><div class="week"><b>Fase 4 · Semanas 7–8</b>Producción, socialización, evaluación y reflexión.</div></div><p class="tiny">La valoración final permitirá revisar evidencias y proponer ajustes para futuras aplicaciones.</p></div></section>
 
-<section class="section alt" id="unidades"><div class="wrap"><div class="eyebrow">04 · Desarrollo curricular</div><h2>Organización de las dos unidades didácticas</h2><p class="intro">La propuesta se desarrolla durante ocho semanas, distribuidas en dos unidades de cuatro semanas y dieciséis sesiones de referencia.</p>
-<article class="unit"><div class="unithead"><span class="eyebrow">Unidad 1 · Semanas 1 a 4</span><h3>Discovering the Text – Building Reading Confidence</h3><p>Descubrir el texto y construir confianza lectora.</p></div><div class="unitbody"><p><b>Propósito:</b> desarrollar estrategias para comprender textos breves e inferir vocabulario contextual.</p><p><b>Resultado de aprendizaje esperado:</b> el estudiante identifica el tema y la idea principal, localiza información explícita, realiza inferencias sencillas y propone significados probables de palabras desconocidas en textos breves sobre temas familiares.</p><div class="pillset"><span class="tag">Conocimientos previos</span><span class="tag">Predicción</span><span class="tag">Idea principal</span><span class="tag">Detalles</span><span class="tag">Vocabulario contextual</span><span class="tag">Comprensión literal e inferencial</span><span class="tag">Portafolio</span></div><h3>Secuencia de actividades y sesiones</h3><div class="rubric"><table class="sessions"><thead><tr><th>Semana / sesión</th><th>Actividad central</th><th>Desarrollo y evidencia</th></tr></thead><tbody>
-<tr><td>1 · Sesión 1</td><td>Diagnóstico inicial</td><td>Lectura breve con preguntas de tema, idea principal, detalles y vocabulario contextual. Evidencia: perfil inicial del grupo.</td></tr>
-<tr><td>1 · Sesión 2</td><td>Predicción a partir de imágenes</td><td>Observación de fotografía o infografía; anticipación del tema y activación de vocabulario. Evidencia: predicciones registradas.</td></tr>
-<tr><td>2 · Sesión 3</td><td>Identificación de la idea principal</td><td>Lectura guiada, análisis del título, primera oración y palabras clave. Evidencia: selección y justificación de la idea principal.</td></tr>
-<tr><td>2 · Sesión 4</td><td>Detectives del vocabulario</td><td>Aplicación de la rutina de seis pasos para inferir significados. Evidencia: ficha de vocabulario y glosario.</td></tr>
-<tr><td>3 · Sesión 5</td><td>Búsqueda de información específica</td><td>Localización de nombres, lugares, fechas, actividades y razones. Evidencia: taller de comprensión literal.</td></tr>
-<tr><td>3 · Sesión 6</td><td>Leer entre líneas</td><td>Construcción de inferencias sencillas y justificación con pistas del texto. Evidencia: respuestas sustentadas.</td></tr>
-<tr><td>4 · Sesión 7</td><td>Compartir lo comprendido</td><td>Conversaciones en parejas y grupos con expresiones modelo. Evidencia: participación oral breve.</td></tr>
-<tr><td>4 · Sesión 8</td><td>My Reading Portfolio</td><td>Organización de evidencias, prueba de salida y autoevaluación. Producto parcial: portafolio lector.</td></tr>
-</tbody></table></div><div class="activity-lab"><h3>Laboratorio de actividades interactivas</h3><p class="activity-intro">Cada sesión incluye una microactividad para practicar y comprobar lo aprendido directamente en esta página. Selecciona una respuesta y comprueba tu resultado.</p><div class="activity-grid" data-activity-grid="unit1"></div><p class="activity-count">Completa las actividades para reforzar tu proceso lector.</p></div><div class="callout"><b>Producto parcial:</b> My Reading Portfolio, integrado por actividades, glosario contextual, respuestas de comprensión, reflexiones y evidencias del proceso.</div></div></article>
-<article class="unit"><div class="unithead"><span class="eyebrow">Unidad 2 · Semanas 5 a 8</span><h3>From Reading to Action – Project-Based Production</h3><p>De la lectura a la acción: producción basada en proyectos.</p></div><div class="unitbody"><p><b>Propósito:</b> transferir las estrategias de comprensión lectora y el vocabulario contextual a la elaboración de un producto comunicativo dirigido a una audiencia definida.</p><p><b>Pregunta orientadora del proyecto:</b> <i>How can we use information from English texts to create a useful guide for our school community?</i></p><p><b>Producto final sugerido:</b> <i>Cadet’s Guide to Everyday English</i>, una guía breve en inglés sobre convivencia, liderazgo, hábitos saludables, cuidado del ambiente, tecnología responsable o vida escolar.</p><div class="pillset"><span class="tag">Lectura para investigar</span><span class="tag">Organización de información</span><span class="tag">Planeación</span><span class="tag">Borrador</span><span class="tag">Creación</span><span class="tag">Retroalimentación</span><span class="tag">Socialización</span></div><h3>Secuencia de actividades y sesiones</h3><div class="rubric"><table class="sessions"><thead><tr><th>Semana / sesión</th><th>Actividad central</th><th>Desarrollo y evidencia</th></tr></thead><tbody>
-<tr><td>5 · Sesión 9</td><td>Explorar y elegir</td><td>Lectura de textos breves de distintos temas; selección del tema y audiencia. Evidencia: ficha de selección argumentada.</td></tr>
-<tr><td>5 · Sesión 10</td><td>Leer para recopilar información</td><td>Identificación de ideas, detalles y vocabulario contextual. Evidencia: organizador de información y registro de fuentes.</td></tr>
-<tr><td>6 · Sesión 11</td><td>Planear el producto</td><td>Definición de propósito, secciones, formato, roles y criterios de calidad. Evidencia: plan del proyecto.</td></tr>
-<tr><td>6 · Sesión 12</td><td>Elaborar el borrador</td><td>Escritura de frases y párrafos sencillos; selección y revisión del vocabulario. Evidencia: primer borrador.</td></tr>
-<tr><td>7 · Sesión 13</td><td>Crear</td><td>Diseño del producto con herramientas digitales o recursos físicos disponibles. Evidencia: versión inicial.</td></tr>
-<tr><td>7 · Sesión 14</td><td>Retroalimentar y revisar</td><td>Intercambio de productos, aplicación de lista de cotejo y revisión de claridad y legibilidad. Evidencia: versión ajustada.</td></tr>
-<tr><td>8 · Sesión 15</td><td>Socializar</td><td>Presentación del producto ante compañeros o audiencia escolar acordada. Evidencia: presentación y rúbrica.</td></tr>
-<tr><td>8 · Sesión 16</td><td>Reflexionar y evaluar</td><td>Autoevaluación, coevaluación y prueba final de lectura. Evidencia: reflexión e instrumento final.</td></tr>
-</tbody></table></div><div class="activity-lab"><h3>Laboratorio de actividades interactivas</h3><p class="activity-intro">Cada sesión incluye una microactividad para practicar y comprobar lo aprendido directamente en esta página. Selecciona una respuesta y comprueba tu resultado.</p><div class="activity-grid" data-activity-grid="unit2"></div><p class="activity-count">Completa las actividades para reforzar tu proceso lector.</p></div><h3>Formatos posibles para el producto</h3><div class="grid"><div class="card"><h3>Folleto o guía</h3><p>Recomendaciones prácticas y vocabulario clave para la comunidad escolar.</p></div><div class="card"><h3>Infografía o mural digital</h3><p>Información organizada visualmente con mensajes breves y claros.</p></div><div class="card"><h3>Presentación interactiva</h3><p>Ideas principales, ejemplos y recomendaciones sustentadas en las lecturas.</p></div><div class="card"><h3>Video breve</h3><p>Explicación oral de la información y presentación de propuestas.</p></div></div><div class="callout"><b>Criterios mínimos:</b> idea central clara, información derivada de los textos, vocabulario trabajado, lenguaje acorde con el nivel del grupo, diseño legible, revisión a partir de comentarios y contribución identificable de cada integrante.</div></div></article></div></section>
+
+<section class="section alt" id="unidades"><div class="wrap">
+<div class="eyebrow">04 · Desarrollo curricular</div><h2>Unidades didácticas: actividades, lecturas y evidencias</h2>
+<p class="intro">Cada actividad presenta su propósito, materiales, instrucciones, contenido de lectura o trabajo, preguntas de aplicación y evidencia. Las actividades interactivas permiten practicar directamente en esta página.</p>
+
+<article class="unit"><div class="unithead"><span class="eyebrow">Unidad 1 · Semanas 1 a 4</span><h3>Discovering the Text – Building Reading Confidence</h3><p>Descubrir el texto y construir confianza lectora.</p></div><div class="unitbody">
+<p><b>Propósito de la unidad:</b> desarrollar estrategias para comprender textos breves e inferir vocabulario contextual, mediante lectura guiada, observación de imágenes, conversación y reflexión.</p>
+<p><b>Producto:</b> <i>My Reading Portfolio</i>, con diagnóstico, anotaciones, glosario, organizadores gráficos, reflexiones y autoevaluación.</p>
+
+<div class="activity-lab">
+<h3>Actividad 1. Diagnóstico inicial</h3><p><b>Propósito.</b> Reconocer el punto de partida de cada estudiante en comprensión literal, inferencial y vocabulario contextual.</p>
+<p><b>Materiales.</b> Texto “A Day in the Life of a Cadet”, lápiz y cuaderno. <a href="https://www.pexels.com/search/cadet%20uniform/" target="_blank" rel="noopener">Buscar imagen de cadetes en formación ↗</a>.</p>
+<h4>Lectura: A Day in the Life of a Cadet</h4>
+<div class="reading-text"><p>Every morning Carlos gets up at 5:30. He makes his bed, puts on his uniform and goes to the parade ground. At school he studies mathematics, history and English. In the afternoon he does physical training. Carlos likes to help his classmates. He says: “A good cadet is responsible and works hard every day.” On weekends he visits his family and helps his mother at home.</p></div>
+<p><b>Instrucciones.</b> 1. Lee el texto completo sin traducir cada palabra. 2. Subraya información sobre la rutina de Carlos. 3. Responde las preguntas. 4. Al terminar, completa el cuestionario de hábitos lectores.</p>
+<div class="activity-grid" data-quiz="diagnostic"></div>
+<h4>Cuestionario de hábitos lectores</h4><p>Marca la opción que mejor describa tus hábitos. No hay respuestas correctas o incorrectas.</p>
+<div class="checklist" data-habits></div>
+<p class="evidence"><b>Evidencia:</b> respuestas del diagnóstico y cuestionario de hábitos lectores. El docente utiliza esta información para ajustar la dificultad de las lecturas.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 2. Lecturas guiadas</h3><p><b>Propósito.</b> Practicar estrategias antes, durante y después de leer, relacionando las acciones de los personajes con valores y situaciones cotidianas.</p>
+<p><b>Instrucciones.</b> 1. Observa la imagen o el título. 2. Predice de qué tratará el texto. 3. Lee por párrafos. 4. Identifica personajes, problema y solución. 5. Comparte qué enseñanza deja la lectura.</p>
+<h4>Texto principal: Helping a Friend</h4>
+<div class="reading-text"><p>Maria saw her classmate Diego sitting alone. He looked sad. “What’s wrong?” she asked. Diego said he forgot his lunch. Maria shared her sandwich with him. Later Diego smiled and said “Thank you”. Maria felt happy because she helped a friend. Good friends help each other.</p></div>
+<p><b>Lecturas para las siguientes sesiones:</b></p>
+<ul><li><b>Cleaning the Park:</b> una comunidad escolar organiza una jornada para recoger residuos y cuidar las zonas verdes.</li><li><b>A Good Leader:</b> un estudiante escucha a su equipo, distribuye tareas y ayuda a resolver un problema.</li><li><b>My Daily Routine:</b> un joven describe sus actividades, responsabilidades y tiempo libre.</li></ul>
+<p><b>Imágenes sugeridas:</b> <a href="https://unsplash.com/s/photos/friends-sharing-food" target="_blank" rel="noopener">amigos compartiendo comida</a> · <a href="https://unsplash.com/s/photos/people-cleaning-park" target="_blank" rel="noopener">limpieza de un parque</a> · <a href="https://unsplash.com/s/photos/young-leader-team" target="_blank" rel="noopener">liderazgo juvenil</a> · <a href="https://unsplash.com/s/photos/student-morning-routine" target="_blank" rel="noopener">rutina de estudiante</a>.</p>
+<p><b>Video de apoyo:</b> <a href="https://www.youtube.com/results?search_query=English+story+Helping+Others+A2" target="_blank" rel="noopener">Buscar “English Story – Helping Others A2” en YouTube ↗</a>. Selecciona un video breve y revisa previamente su vocabulario y adecuación al grupo.</p>
+<div class="activity-grid" data-quiz="guided"></div>
+<p class="evidence"><b>Evidencia:</b> predicciones, anotaciones del texto y respuestas de comprensión.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 3. Análisis de imágenes e infografías</h3><p><b>Propósito.</b> Activar conocimientos previos y construir predicciones a partir de información visual antes de leer.</p>
+<p><b>Materiales.</b> Infografía “5 Values of a Cadet” con Respect, Responsibility, Honesty, Teamwork y Discipline; fotografía de un parque limpio y otro con residuos; imagen de liderazgo juvenil; infografía “Daily Habits of Successful People”.</p>
+<p><b>Instrucciones.</b> 1. Observa cada imagen durante un minuto. 2. Describe tres elementos que aparecen. 3. Predice el tema y escribe cinco palabras que podrían aparecer en el texto. 4. Lee el texto relacionado. 5. Compara tus predicciones con la información encontrada.</p>
+<p><b>Fuentes para localizar imágenes:</b> <a href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a> · <a href="https://pixabay.com/" target="_blank" rel="noopener">Pixabay</a> · <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a>.</p>
+<div class="activity-grid" data-quiz="images"></div>
+<p class="evidence"><b>Evidencia:</b> ficha Predicción → Observación → Comparación con el texto.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 4. Identificación de palabras clave</h3><p><b>Propósito.</b> Reconocer palabras que aportan información esencial para comprender el sentido de un texto.</p>
+<p><b>Instrucciones.</b> 1. Relee “Helping a Friend”. 2. Selecciona entre seis y ocho palabras clave. 3. Explica por qué cada palabra es importante. 4. Escribe una oración propia con al menos tres palabras.</p>
+<p><b>Palabras de referencia:</b> responsible, share, clean, leader, routine, respect, teamwork, environment.</p>
+<div class="mini-table"><div class="mini-row mini-head"><span>Word</span><span>Why is it important?</span><span>Example sentence</span></div><div class="mini-row"><span>share</span><span>It explains Maria’s action.</span><span>We share our materials.</span></div><div class="mini-row"><span>responsible</span><span>It describes a positive value.</span><span>A cadet is responsible.</span></div></div>
+<div class="activity-grid" data-quiz="keywords"></div>
+<p class="evidence"><b>Evidencia:</b> tabla de palabras clave completada y oraciones propias.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 5. Construcción de glosarios</h3><p><b>Propósito.</b> Ampliar el vocabulario a partir del significado que las palabras adquieren dentro de una lectura.</p>
+<p><b>Formato obligatorio:</b> Palabra | Definición en contexto | Sinónimo o imagen | Mi oración.</p>
+<p><b>Ejemplos de entradas:</b> responsible, share, environment, leadership, daily routine, respect y teamwork.</p>
+<div class="glossary-builder"><div class="glossary-fields"><input id="gl-word" placeholder="Word (ej. teamwork)"><input id="gl-meaning" placeholder="Meaning in the text"><input id="gl-syn" placeholder="Synonym or image description"><input id="gl-sentence" placeholder="My sentence"></div><button type="button" id="add-glossary">Agregar palabra</button><button type="button" id="copy-glossary" class="secondary">Copiar mi glosario</button><div id="glossary-list" aria-live="polite"></div></div>
+<p class="evidence"><b>Evidencia:</b> glosario progresivo. Meta de la unidad: mínimo 20 palabras contextualizadas.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 6. Talleres de comprensión</h3><p><b>Propósito.</b> Verificar comprensión literal, inferencial y capacidad para expresar una opinión sustentada.</p>
+<p><b>Texto base:</b> vuelve a leer “Helping a Friend”. Responde sin copiar frases completas cuando puedas expresar la idea con tus propias palabras.</p>
+<div class="activity-grid" data-quiz="comprehension"></div>
+<p><b>Preguntas abiertas para el cuaderno:</b> Why is helping important? What value does Maria show? What would you do in Diego’s situation? Justifica tus respuestas.</p>
+<p class="evidence"><b>Evidencia:</b> taller resuelto y respuestas abiertas con justificación.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 7. Conversaciones en parejas y grupos</h3><p><b>Propósito.</b> Comunicar ideas sobre las lecturas, escuchar otras interpretaciones y relacionar los textos con experiencias personales.</p>
+<p><b>Instrucciones.</b> 1. Formen parejas o grupos de tres. 2. Elijan una tarjeta de pregunta. 3. Cada participante responde con una o dos frases. 4. Escuchen y hagan una pregunta de seguimiento. 5. Compartan una conclusión del grupo.</p>
+<div class="question-cards"><div><b>Card 1</b><p>What is the main idea?</p></div><div><b>Card 2</b><p>Do you agree with the character? Why?</p></div><div><b>Card 3</b><p>Have you ever helped a friend like this?</p></div><div><b>Card 4</b><p>What value do you see in this text?</p></div></div>
+<p><b>Expresiones de apoyo:</b> “I think…”, “In my opinion…”, “I agree because…”, “The text shows…”.</p>
+<p class="evidence"><b>Evidencia:</b> participación oral y registro de una conclusión grupal.</p>
+</div>
+
+<div class="activity-lab">
+<h3>Actividad 8. Elaboración del portafolio lector – My Reading Portfolio</h3><p><b>Propósito.</b> Organizar y valorar las evidencias del proceso de lectura y vocabulario.</p>
+<p><b>Secciones obligatorias:</b></p><div class="portfolio-checklist"><label><input type="checkbox"> 1. Diagnóstico inicial</label><label><input type="checkbox"> 2. Textos leídos y anotaciones</label><label><input type="checkbox"> 3. Glosario con mínimo 20 palabras</label><label><input type="checkbox"> 4. Organizadores gráficos</label><label><input type="checkbox"> 5. Reflexiones semanales</label><label><input type="checkbox"> 6. Autoevaluación final</label></div>
+<p><b>Reflexión final:</b> What reading strategy helped you most? Which words were difficult? What can you do better next time?</p>
+<p class="evidence"><b>Evidencia:</b> portafolio físico o digital organizado y autoevaluación final.</p>
+</div>
+</div></article>
+
+<article class="unit"><div class="unithead"><span class="eyebrow">Unidad 2 · Semanas 5 a 8</span><h3>From Reading to Action – Project-Based Production</h3><p>De la lectura a la acción: producción basada en proyectos.</p></div><div class="unitbody">
+<p><b>Propósito de la unidad:</b> aplicar la comprensión lectora y el vocabulario contextual en la creación de un producto comunicativo para la comunidad escolar.</p>
+<p><b>Producto final:</b> <i>Cadet’s Guide to Everyday English</i>, en formato de folleto, presentación Canva, mural digital o video de 1 a 2 minutos. Debe incluir información de las lecturas, vocabulario aprendido y consejos prácticos.</p>
+<div class="activity-lab"><h3>Semana 5. Exploring and organizing information</h3><p><b>Propósito.</b> Explorar un tema, leer fuentes breves y seleccionar información confiable y útil para el proyecto.</p>
+<p><b>Textos temáticos:</b> “The Honest Cadet” (valores), “A Young Leader in My School” (liderazgo), “How We Protect Our Planet” (medio ambiente) y “My Perfect Weekend” (vida cotidiana).</p>
+<h4>Texto de lectura: How We Protect Our Planet</h4><div class="reading-text"><p>Every day we can help the environment. We can use less plastic, turn off the lights and recycle paper. In our school, cadets clean the garden every Friday. They plant trees and pick up trash. A clean environment is important for our health and for the future. Leaders teach others to respect nature. Small actions make a big difference.</p></div>
+<p><b>Instrucciones.</b> 1. Lee el texto y señala el tema. 2. Identifica tres acciones para proteger el ambiente. 3. Selecciona cinco palabras clave. 4. Anota qué información podrías incluir en una guía para la comunidad escolar.</p>
+<p><b>Imágenes:</b> <a href="https://pixabay.com/images/search/recycling%20infographic/" target="_blank" rel="noopener">reciclaje</a> · <a href="https://unsplash.com/s/photos/planting-trees" target="_blank" rel="noopener">plantación de árboles</a> · <a href="https://unsplash.com/s/photos/team-leadership" target="_blank" rel="noopener">liderazgo</a> · <a href="https://unsplash.com/s/photos/weekend-routine" target="_blank" rel="noopener">vida cotidiana</a>.</p>
+<p><b>Video sugerido:</b> <a href="https://www.youtube.com/results?search_query=protect+the+environment+English+for+teens" target="_blank" rel="noopener">Buscar “Protect the Environment – English for Teens” ↗</a> o <a href="https://www.youtube.com/results?search_query=leadership+for+teens+English+story" target="_blank" rel="noopener">“Leadership for Teens – English Story” ↗</a>.</p>
+<div class="activity-grid" data-quiz="week5"></div>
+<p class="evidence"><b>Evidencia:</b> organizador de información con tema, idea principal, detalles, vocabulario y fuente consultada.</p>
+</div>
+
+<div class="activity-lab"><h3>Semana 6. Planning our project</h3><p><b>Propósito.</b> Organizar el trabajo colaborativo antes de elaborar el producto final.</p>
+<p><b>Instrucciones.</b> 1. Definan el tema y la audiencia. 2. Seleccionen el formato. 3. Elijan vocabulario clave. 4. Distribuyan roles. 5. Elaboren un borrador del contenido.</p>
+<div class="project-planner"><label>Topic / Tema<input id="p-topic" placeholder="Example: Healthy habits at school"></label><label>Product format / Formato<select id="p-format"><option>Brochure / Folleto</option><option>Canva presentation</option><option>Digital mural</option><option>1–2 minute video</option></select></label><label>Key vocabulary / Vocabulario<input id="p-vocab" placeholder="healthy, water, exercise..."></label><label>Team roles / Roles<input id="p-roles" placeholder="Reader, writer, designer, presenter..."></label><label>Draft / Borrador<textarea id="p-draft" rows="3" placeholder="Write the main ideas and practical recommendations..."></textarea></label><button id="copy-plan" type="button">Copiar planificación</button></div>
+<p class="evidence"><b>Evidencia:</b> plantilla de planificación diligenciada y acuerdos del equipo.</p>
+</div>
+
+<div class="activity-lab"><h3>Semana 7. Creating our final product</h3><p><b>Propósito.</b> Elaborar una guía que comunique de forma clara la información comprendida en las lecturas.</p>
+<p><b>Producto:</b> <i>Cadet’s Guide to Everyday English</i>. El equipo elige uno de estos formatos:</p>
+<div class="question-cards"><div><b>Folleto</b><p>Recomendaciones breves e ilustradas.</p></div><div><b>Presentación Canva</b><p>Ideas principales, ejemplos y consejos.</p></div><div><b>Mural digital</b><p>Información visual organizada por temas.</p></div><div><b>Video corto</b><p>Explicación oral de 1 a 2 minutos.</p></div></div>
+<p><b>Lista de verificación del producto:</b></p><div class="portfolio-checklist"><label><input type="checkbox"> Incluye información tomada de las lecturas.</label><label><input type="checkbox"> Utiliza vocabulario trabajado en la unidad.</label><label><input type="checkbox"> Presenta consejos prácticos y comprensibles.</label><label><input type="checkbox"> Tiene título, organización y apoyo visual.</label><label><input type="checkbox"> Usa inglés adecuado al nivel del grupo.</label><label><input type="checkbox"> Todos los integrantes aportaron al producto.</label></div>
+<p><b>Herramienta sugerida:</b> <a href="https://www.canva.com/education/" target="_blank" rel="noopener">Canva para Educación ↗</a>.</p>
+<p class="evidence"><b>Evidencia:</b> borrador revisado y versión final del producto.</p>
+</div>
+
+<div class="activity-lab"><h3>Semana 8. Sharing and evaluating</h3><p><b>Propósito.</b> Socializar el producto, recibir retroalimentación y reflexionar sobre los aprendizajes logrados.</p>
+<p><b>Instrucciones.</b> 1. Presenten el producto en 1–2 minutos o según el formato. 2. Expliquen el tema y dos ideas importantes. 3. Mencionen vocabulario aprendido. 4. Escuchen los comentarios. 5. Completen coevaluación y autoevaluación.</p>
+<h4>Rúbrica sencilla</h4><div class="mini-table"><div class="mini-row mini-head"><span>Criterio</span><span>Qué se observa</span><span>Nivel 1–4</span></div><div class="mini-row"><span>Contenido</span><span>Información clara y relacionada con las lecturas.</span><span>1 2 3 4</span></div><div class="mini-row"><span>Vocabulario</span><span>Uso adecuado de palabras trabajadas.</span><span>1 2 3 4</span></div><div class="mini-row"><span>Presentación oral</span><span>Mensaje comprensible y organizado.</span><span>1 2 3 4</span></div><div class="mini-row"><span>Trabajo en equipo</span><span>Participación y cumplimiento de roles.</span><span>1 2 3 4</span></div></div>
+<div class="activity-grid" data-quiz="week8"></div>
+<h4>Coevaluación y autoevaluación</h4><div class="portfolio-checklist"><label><input type="checkbox"> Nuestro producto comunica una idea clara.</label><label><input type="checkbox"> Usamos vocabulario aprendido en las lecturas.</label><label><input type="checkbox"> Escuchamos y aprovechamos la retroalimentación.</label><label><input type="checkbox"> Cumplí mi responsabilidad dentro del equipo.</label><label><input type="checkbox"> Identifico algo que puedo mejorar.</label></div>
+<p class="evidence"><b>Evidencia:</b> presentación, rúbrica diligenciada, coevaluación y reflexión individual.</p>
+</div>
+</div></article>
+
+<div class="callout"><b>Nota para la implementación en Google Sites.</b> Esta página presenta el contenido y las actividades de práctica. Los formularios de entrega, cuestionarios institucionales o carpetas de Google Drive deben crearse con la cuenta docente e insertarse mediante sus enlaces reales. Los videos sugeridos se presentan como búsquedas para que el docente seleccione y revise el recurso más apropiado antes de publicarlo.</div>
+</div></section>
 
 <section class="section" id="recursos"><div class="wrap"><div class="eyebrow">05 · Mediaciones didácticas</div><h2>Actividades y recursos para el aprendizaje</h2><p class="intro">Los recursos se seleccionarán de acuerdo con el propósito de cada sesión, el nivel diagnosticado y las condiciones de acceso. La propuesta combina materiales impresos y digitales para evitar que la conectividad sea una barrera.</p><div class="grid"><article class="card"><div class="resource"><div class="symbol">📖</div><div><h3>Textos de lectura graduada</h3><p>Textos originales o adaptados sobre la vida cotidiana, la convivencia, el ambiente, el liderazgo y los hábitos saludables.</p></div></div></article><article class="card"><div class="resource"><div class="symbol">🖼️</div><div><h3>Imágenes e infografías</h3><p>Fotografías, organizadores visuales y tarjetas para activar conocimientos y anticipar el contenido.</p></div></div></article><article class="card"><div class="resource"><div class="symbol">🔊</div><div><h3>Audios y lectura en voz alta</h3><p>Escucha de textos y práctica de pronunciación como apoyo a la comprensión multimodal.</p></div></div></article><article class="card"><div class="resource"><div class="symbol">🎬</div><div><h3>Videos educativos</h3><p>Material audiovisual breve para contextualizar vocabulario, situaciones y expresiones del inglés cotidiano.</p></div></div></article><article class="card"><div class="resource"><div class="symbol">🧩</div><div><h3>Actividades interactivas</h3><p>Cuestionarios, tarjetas de vocabulario, ejercicios de asociación y juegos de comprensión.</p></div></div></article><article class="card"><div class="resource"><div class="symbol">📁</div><div><h3>Portafolio y evaluación</h3><p>Guías, fichas, listas de cotejo, rúbricas y reflexiones para documentar el proceso.</p></div></div></article></div>
 <h3 style="margin-top:2.2rem">Muestra de recurso visual</h3><div class="split"><div class="photo"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1100&q=85" alt="Materiales escolares y actividad de aprendizaje"></div><div><h3>Activar, observar y anticipar</h3><p>Antes de leer, el docente presenta una imagen relacionada con el tema y propone preguntas para activar conocimientos previos: ¿qué observas?, ¿qué situación representa?, ¿qué palabras podrían aparecer en el texto?</p><p>Las respuestas pueden expresarse inicialmente en español y luego reformularse con modelos sencillos en inglés.</p></div></div>
@@ -113,5 +241,71 @@ document.querySelectorAll("[data-activity-grid]").forEach(grid=>{
   grid.appendChild(card);
  });
 });
+
+const quizBank={
+diagnostic:[
+["What time does Carlos get up?",["At 5:30","At 6:30","At 7:00"],0,"The first sentence gives the time."],
+["What does Carlos do before going to the parade ground?",["He watches TV","He makes his bed and puts on his uniform","He visits his family"],1,"Look for the actions in the morning."],
+["Which subjects does Carlos study?",["Science and art","Mathematics, history and English","Music and geography"],1,"Find the list of school subjects."],
+["What does Carlos do in the afternoon?",["Physical training","He sleeps","He goes shopping"],0,"The text says: In the afternoon…"],
+["What does Carlos do on weekends?",["He goes to the parade ground","He visits his family and helps at home","He studies all day"],1,"Read the final sentence."],
+["The word “responsible” describes someone who…",["does their duties","never studies","is always late"],0,"Use the sentence about a good cadet."],
+["Why does Carlos help his classmates?",["He wants to be helpful","He dislikes school","He has no homework"],0,"This is an inference; choose the most reasonable idea."],
+["What is the main idea of the text?",["Carlos’s daily life and responsibilities","A football competition","A family holiday"],0,"Think about the whole text, not one detail."]
+],
+guided:[
+["Who was sitting alone?",["Maria","Diego","The teacher"],1,"The first two sentences introduce Diego."],
+["How did Diego look?",["Sad","Angry","Excited"],0,"Look at the second sentence."],
+["What did Maria share?",["Her book","Her sandwich","Her water bottle"],1,"Find the action Maria took."],
+["How did Diego feel at the end?",["Worried","Tired","Happy"],2,"The text says Diego smiled and thanked Maria."],
+["Why did Maria feel happy?",["Because she helped a friend","Because she went home","Because she won a game"],0,"The reason appears in the last sentences."],
+["What does “shared” mean in this context?",["Kept everything","Gave part of something to another person","Forgot something"],1,"Use the sandwich situation as a clue."]
+],
+images:[
+["An image shows students picking up rubbish in a park. What is the likely topic?",["Protecting the environment","A music lesson","A birthday party"],0,"Use the actions and objects you can see."],
+["A poster includes Respect, Honesty and Teamwork. What does it probably present?",["Values","Weather","Sports results"],0,"Look for the common category of the words."],
+["A student is speaking while classmates listen. What could the image suggest?",["Leadership","Sleeping","Shopping"],0,"Think about the role of the person speaking."],
+["Why compare a clean park with a dirty park?",["To notice differences and discuss care for public spaces","To learn colours only","To practise numbers"],0,"The comparison helps you predict a text topic." ]
+],
+keywords:[
+["Which word is most important to the text “Helping a Friend”?",["Sandwich","Shared","Classroom"],1,"Choose the word that expresses the key action."],
+["Which word is connected to caring for nature?",["Environment","Uniform","Weekend"],0,"Think about the natural world."],
+["Which word describes guiding and supporting a group?",["Leadership","Lunch","Routine"],0,"It names a quality or role."],
+["Why do we identify key words?",["To understand the central meaning","To translate every word","To make the text longer"],0,"Key words help us identify the main ideas."]
+],
+comprehension:[
+["Who was sad in the story?",["Maria","Diego","A teacher"],1,"Literal question: locate the character."],
+["What did Maria do to help?",["She shared her sandwich","She called the police","She left the classroom"],0,"Find the action in the middle of the text."],
+["What happened after Maria shared her lunch?",["Diego smiled and thanked her","Diego went to sleep","Maria lost her bag"],0,"Read the final part."],
+["What value does Maria show?",["Kindness and solidarity","Dishonesty","Impatience"],0,"Infer the value from her action."]
+],
+week5:[
+["What is the main topic of the reading?",["Helping the environment","A school competition","A family celebration"],0,"The first and final sentences express the topic."],
+["What do cadets do every Friday?",["Clean the garden","Turn off every computer","Visit a museum"],0,"Find the detail about Friday."],
+["Which action helps save resources?",["Use less plastic","Leave lights on","Throw paper away"],0,"The text lists practical actions."],
+["What does “pick up trash” mean?",["Collect rubbish","Buy new clothes","Plant flowers"],0,"Use the context of cleaning the garden."],
+["Why is a clean environment important?",["For health and the future","Only for decoration","Because school is closed"],0,"The text gives two reasons."]
+],
+week8:[
+["What should a presentation include?",["The topic and important ideas","Only the names of students","Unrelated pictures"],0,"A presentation should communicate the project."],
+["Which is useful feedback?",["Your vocabulary is clear; check this spelling.","This is terrible.","I don't care."],0,"Feedback should be respectful and specific."],
+["What is a good self-evaluation?",["I can explain the main idea, but I need to practise new words.","I never need to improve.","I did not read anything."],0,"Reflect on a strength and an area to improve."]
+]};
+document.querySelectorAll("[data-quiz]").forEach(container=>{
+ const key=container.dataset.quiz;(quizBank[key]||[]).forEach((q,i)=>{
+  const card=document.createElement("div");card.className="quiz-card";
+  const options=q[1].map((v,j)=>'<label><input type="radio" name="'+key+'-'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+v+'</label>').join("");
+  card.innerHTML='<p>'+(i+1)+'. '+q[0]+'</p>'+options+'<button type="button">Comprobar</button><div class="quiz-feedback" aria-live="polite"></div>';
+  card.querySelector("button").addEventListener("click",()=>{const chosen=card.querySelector("input:checked"),fb=card.querySelector(".quiz-feedback");if(!chosen){fb.textContent="Selecciona una respuesta.";return;}const ok=Number(chosen.value)===q[2];fb.textContent=ok?"¡Correcto! "+q[3]:"Inténtalo de nuevo. Pista: "+q[3];fb.style.color=ok?"#23744b":"#98651b";});container.appendChild(card);
+ });
+});
+const habits=["I read in English at least once a week.","I try to understand a text before translating every word.","I use titles and pictures to predict the topic.","I write down new words and their context.","I read again when I do not understand."];
+const habitsBox=document.querySelector("[data-habits]");
+if(habitsBox) habits.forEach((s,i)=>{const row=document.createElement("label");row.innerHTML='<span>'+s+'</span><select aria-label="Answer"><option>Yes</option><option>No</option><option>Sometimes</option></select>';habitsBox.appendChild(row);});
+const glossary=[];
+document.getElementById("add-glossary")?.addEventListener("click",()=>{const ids=["gl-word","gl-meaning","gl-syn","gl-sentence"],vals=ids.map(id=>document.getElementById(id).value.trim());if(vals.some(v=>!v)){alert("Completa los cuatro campos.");return;}glossary.push(vals);ids.forEach(id=>document.getElementById(id).value="");renderGlossary();});
+function renderGlossary(){const box=document.getElementById("glossary-list");if(!box)return;box.innerHTML='<table><thead><tr><th>Word</th><th>Meaning in context</th><th>Synonym / image</th><th>My sentence</th></tr></thead><tbody>'+glossary.map(row=>'<tr>'+row.map(v=>'<td>'+v.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))+'</td>').join("")+'</tr>').join("")+'</tbody></table><p>'+glossary.length+' palabra(s) agregada(s).</p>';}
+document.getElementById("copy-glossary")?.addEventListener("click",()=>{const txt=["Word | Meaning | Synonym/image | My sentence",...glossary.map(r=>r.join(" | "))].join("\n");if(navigator.clipboard?.writeText)navigator.clipboard.writeText(txt).then(()=>alert("Glosario copiado."));else alert(txt);});
+document.getElementById("copy-plan")?.addEventListener("click",()=>{const ids=["p-topic","p-format","p-vocab","p-roles","p-draft"];const labels=["Topic","Format","Key vocabulary","Team roles","Draft"];const txt=labels.map((l,i)=>l+": "+document.getElementById(ids[i]).value).join("\n");if(navigator.clipboard?.writeText)navigator.clipboard.writeText(txt).then(()=>alert("Planificación copiada."));else alert(txt);});
 </script>
 </body></html>
