@@ -1,32 +1,41 @@
 # Reading Pathways A2
 
-Interactive learning website for an A2 English reading sequence.
+Sitio web académico de presentación de una propuesta de innovación didáctica para fortalecer la comprensión lectora y el vocabulario contextual en inglés.
 
-## Local preview
+## Contexto de la propuesta
 
-Open `index.html` in a modern browser.
+- **Institución:** Academia Militar José María Tello.
+- **Ubicación:** Pitalito, Huila, Colombia.
+- **Población:** básica secundaria y media, con adaptaciones según diagnóstico.
+- **Nivel de referencia:** A2 del Marco Común Europeo de Referencia para las Lenguas.
+- **Modalidad:** B-learning.
+- **Duración:** 8 semanas, organizadas en 2 unidades didácticas.
 
-## Publish with GitHub Pages
+## Contenido del sitio
 
-1. Open the repository Settings.
-2. Select **Pages** in the sidebar.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site. The public URL will be shown in the Pages settings.
+1. Contextualización y situación problemática.
+2. Presentación, pregunta orientadora y objetivos.
+3. Fundamentación metodológica: lectura guiada, ABP, aprendizaje basado en tareas y DUA.
+4. Unidad 1: *Discovering the Text – Building Reading Confidence*.
+5. Unidad 2: *From Reading to Action – Project-Based Production*.
+6. Actividades, recursos multimedia y enlaces externos.
+7. Articulación curricular, evaluación y seguimiento.
+8. Resultados esperados, sostenibilidad y referencias en APA 7.
 
-## Website sections
+## Publicación con GitHub Pages
 
-- Welcome and learning route
-- Diagnostic reading task
-- Mission 1: main idea and explicit details
-- Vocabulary Lab: contextual clues
-- Mission 2: inference
-- Mission 3: reading for action
-- Final collaborative project
-- Personal portfolio and progress checklist
+1. Abrir **Settings** del repositorio.
+2. Seleccionar **Pages**.
+3. En **Build and deployment**, elegir **Deploy from a branch**.
+4. Seleccionar la rama `main` y la carpeta `/ (root)`.
+5. Guardar y esperar la publicación. GitHub mostrará la URL pública del sitio.
 
-The progress checklist and reflection are stored in the learner's browser using local storage. They are not transmitted to a teacher or stored in a central gradebook.
+## Recursos y accesibilidad
 
-## Educational note
+El sitio incorpora imágenes externas, enlaces a recursos del British Council y herramientas educativas, y un botón de lectura en voz alta que utiliza la síntesis de voz del navegador. Se recomienda disponer también de copias impresas y alternativas sin conexión durante la implementación.
 
-This is a proposed instructional sequence. Activities and sample texts are designed for practice and should be adapted to learners' grade and proficiency level.
+## Nota académica
+
+La propuesta es un diseño pedagógico inicial. Los resultados e impactos se presentan como expectativas que deberán verificarse mediante la implementación y el análisis de evidencias; no son resultados empíricos ya comprobados.
+
+La rama `version-inicial-actividades` conserva la versión anterior del sitio como respaldo.
